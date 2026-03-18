@@ -8,6 +8,10 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
+app.get("/", (req, res) => {
+  res.json({ message: "Hidani Tech Backend is running! 🚀" });
+});
+
 app.use("/api", require("./routes"));
 
 // ── MongoDB connection ──────────────────────────────────────────────────
